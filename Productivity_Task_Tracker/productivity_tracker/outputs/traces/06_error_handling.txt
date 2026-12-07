@@ -1,0 +1,27 @@
+$ python main.py --file tasks.csv add  --category Work --due 2026-12-12
+[stderr] [ERROR] Title cannot be empty.
+[exit code 1]
+
+$ python main.py --file tasks.csv add "Bad date" --category Work --due 31/12/2026
+[stderr] [ERROR] Due date '31/12/2026' is not a valid date (use YYYY-MM-DD).
+[exit code 1]
+
+$ python main.py --file tasks.csv add "Bad cat" --category Hobby --due 2026-12-12
+[stderr] [ERROR] Category must be one of Study, Work, Personal, Health, Finance, Other (got 'Hobby').
+[exit code 1]
+
+$ python main.py --file tasks.csv add "Bad minutes" --category Work --due 2026-12-12 --est 99999
+[stderr] [ERROR] Estimated minutes must be between 0 and 1440.
+[exit code 1]
+
+$ python main.py --file tasks.csv update 9999 title x
+[stderr] [ERROR] No task with id 9999.
+[exit code 1]
+
+$ python main.py --file tasks.csv delete abc
+[stderr] [ERROR] Task id must be a whole number (got 'abc').
+[exit code 1]
+
+$ python main.py --file tasks.csv update 1 colour red
+[stderr] [ERROR] Cannot update field(s): colour.
+[exit code 1]

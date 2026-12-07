@@ -1,0 +1,35 @@
+$ python -m pytest -v
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/claude/productivity_tracker
+...
+tests/test_validators.py::test_title_empty_rejected[   ] PASSED          [ 66%]
+tests/test_validators.py::test_title_empty_rejected[None] PASSED         [ 68%]
+tests/test_validators.py::test_date_invalid_rejected[2026-02-30] PASSED  [ 70%]
+tests/test_validators.py::test_date_invalid_rejected[07/12/2026] PASSED  [ 71%]
+tests/test_validators.py::test_date_invalid_rejected[tomorrow] PASSED    [ 73%]
+tests/test_validators.py::test_date_invalid_rejected[2026-13-01] PASSED  [ 75%]
+tests/test_validators.py::test_date_invalid_rejected[2026-1-1x] PASSED   [ 76%]
+tests/test_validators.py::test_minutes_invalid_rejected[abc] PASSED      [ 78%]
+tests/test_validators.py::test_minutes_invalid_rejected[-5] PASSED       [ 80%]
+tests/test_validators.py::test_minutes_invalid_rejected[12.5] PASSED     [ 81%]
+tests/test_validators.py::test_minutes_invalid_rejected[1441] PASSED     [ 83%]
+tests/test_validators.py::test_category_priority_status_invalid PASSED   [ 85%]
+tests/test_validators.py::test_task_id_invalid[0] PASSED                 [ 86%]
+tests/test_validators.py::test_task_id_invalid[-1] PASSED                [ 88%]
+tests/test_validators.py::test_task_id_invalid[x] PASSED                 [ 90%]
+tests/test_validators.py::test_task_id_invalid[1.5] PASSED               [ 91%]
+tests/test_validators.py::test_title_length_boundary PASSED              [ 93%]
+tests/test_validators.py::test_description_length_boundary PASSED        [ 95%]
+tests/test_validators.py::test_minutes_boundaries PASSED                 [ 96%]
+tests/test_validators.py::test_leap_day_boundary PASSED                  [ 98%]
+tests/test_validators.py::test_due_before_created_rejected_same_day_ok PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/test_analytics_cli.py::test_analysis_with_no_completed_tasks
+tests/test_analytics_cli.py::test_single_task_boundary
+  /home/claude/productivity_tracker/tracker/analytics.py:143: UserWarning: Tight layout not applied. The bottom and top margins cannot be made large enough to accommodate all Axes decorations.
+    fig.tight_layout()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 60 passed, 2 warnings in 2.16s ========================

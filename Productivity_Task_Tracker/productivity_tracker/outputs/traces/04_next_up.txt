@@ -1,0 +1,7 @@
+$ python main.py --file tasks.csv next
+  score  70 | #9 Book insurance check-up (Critical, due 2026-11-10)
+  score  70 | #57 Call about insurance (Critical, due 2026-11-29)
+  score  70 | #72 Call about algorithms (Critical, due 2026-11-17)
+  score  60 | #41 Call about algorithms (High, due 2026-11-24)
+  score  50 | #25 Read chapter on client (Medium, due 2026-12-04)
+[exit code 0]

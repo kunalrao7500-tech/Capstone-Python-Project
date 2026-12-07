@@ -1,0 +1,26 @@
+$ python main.py --file tasks.csv menu
+==============================================================================
+ PRODUCTIVITY & TASK TRACKER
+1) Add task      2) Update task    3) Complete task  4) Delete task
+5) Search        6) List all       7) Next up (urgency ranking)
+8) Analytics & charts              9) Export JSON    0) Exit
+Select: Invalid menu choice - enter a number from 0 to 9.
+==============================================================================
+ PRODUCTIVITY & TASK TRACKER
+1) Add task      2) Update task    3) Complete task  4) Delete task
+5) Search        6) List all       7) Next up (urgency ranking)
+8) Analytics & charts              9) Export JSON    0) Exit
+Select: Title: Category (Study/Work/Personal/Health/Finance/Other): Priority (Low/Medium/High/Critical) [Medium]: Due date YYYY-MM-DD: Description: Estimated minutes (optional): [ERROR] Due date 'not-a-date' is not a valid date (use YYYY-MM-DD).
+==============================================================================
+ PRODUCTIVITY & TASK TRACKER
+1) Add task      2) Update task    3) Complete task  4) Delete task
+5) Search        6) List all       7) Next up (urgency ranking)
+8) Analytics & charts              9) Export JSON    0) Exit
+Select: Task id: [ERROR] Task id must be a whole number (got 'abc').
+==============================================================================
+ PRODUCTIVITY & TASK TRACKER
+1) Add task      2) Update task    3) Complete task  4) Delete task
+5) Search        6) List all       7) Next up (urgency ranking)
+8) Analytics & charts              9) Export JSON    0) Exit
+Select: Goodbye.
+[exit code 0]

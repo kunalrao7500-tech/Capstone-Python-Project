@@ -1,0 +1,10 @@
+$ python main.py --file tasks.csv search python
+ ID  Title                          Category  Priority Status      Due       
+-----------------------------------------------------------------------------
+ 24  Prepare Python report          Work      Medium   Completed   2026-11-27
+ 45  Plan Python trip               Personal  Critical Completed   2026-11-04
+[exit code 0]
+
+$ python main.py --file tasks.csv search --category Health --status Pending
+  (no tasks)
+[exit code 0]

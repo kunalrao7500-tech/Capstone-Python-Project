@@ -1,0 +1,31 @@
+$ python main.py --file tasks.csv add "Submit capstone report" --category Study --priority Critical --due 2026-12-12 --est 120
+Added task #73: Submit capstone report
+[exit code 0]
+
+$ python main.py --file tasks.csv search capstone
+ ID  Title                          Category  Priority Status      Due       
+-----------------------------------------------------------------------------
+ 73  Submit capstone report         Study     Critical Pending     2026-12-12
+[exit code 0]
+
+$ python main.py --file tasks.csv update 73 priority High
+Task 73 updated.
+[exit code 0]
+
+$ python main.py --file tasks.csv complete 73 --actual 150
+Task 73 completed.
+[exit code 0]
+
+$ python main.py --file tasks.csv search capstone
+ ID  Title                          Category  Priority Status      Due       
+-----------------------------------------------------------------------------
+ 73  Submit capstone report         Study     High     Completed   2026-12-12
+[exit code 0]
+
+$ python main.py --file tasks.csv delete 73
+Task 73 deleted.
+[exit code 0]
+
+$ python main.py --file tasks.csv search capstone
+  (no tasks)
+[exit code 0]

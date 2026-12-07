@@ -1,0 +1,23 @@
+$ python main.py --file tasks.csv list --sort priority
+ ID  Title                          Category  Priority Status      Due       
+-----------------------------------------------------------------------------
+ 66  Practice monthly problems      Study     Critical Completed   2026-10-04
+ 29  Book SQL appointment           Personal  Critical Completed   2026-10-12
+ 34  Sort yoga items                Other     Critical Completed   2026-10-13
+ 14  File gym documents             Finance   Critical Completed   2026-10-21
+ 45  Plan Python trip               Personal  Critical Completed   2026-11-04
+  9  Book insurance check-up        Health    Critical In Progress 2026-11-10
+ 72  Call about algorithms          Personal  Critical Pending     2026-11-17
+ 57  Call about insurance           Personal  Critical In Progress 2026-11-29
+ 39  Revise tax notes               Study     Critical Completed   2026-12-15
+ 13  Book SQL appointment           Personal  High     Completed   2026-10-05
+ 63  Fix statistics issue           Other     High     Completed   2026-10-09
+ 43  Finish SQL assignment          Study     High     Completed   2026-10-19
+ 28  Sort SQL items                 Other     High     Completed   2026-10-20
+ 31  Read chapter on insurance      Study     High     Completed   2026-10-20
+ 59  Call about weekly              Personal  High     Completed   2026-10-25
+ 37  Plan home trip                 Personal  High     Completed   2026-10-27
+  3  Prepare client report          Work      High     Completed   2026-11-01
+ 55  Practice laptop problems       Study     High     Completed   2026-11-01
+ 49  Practice algorithms problems   Study     High     Completed   2026-11-03
+...

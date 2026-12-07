@@ -1,0 +1,48 @@
+$ python main.py demo
+Sample data written to data/tasks.csv
+==============================================================================
+ PRODUCTIVITY REPORT
+==============================================================================
+  Total Tasks                  72
+  Completed                    58
+  In Progress                  4
+  Pending                      10
+  Completion Rate Pct          80.6
+  On Time Rate Pct             63.8
+  Overdue Open                 10
+  Avg Days To Complete         7.3
+  Total Hours Logged           88.9
+  Estimate Accuracy Pct        117.0
+  Productivity Score           76.6
+
+By category:
+category  total  completed  avg_days  completion_rate_pct
+   Study     17         15       7.7                 88.2
+    Work     17         13       7.3                 76.5
+Personal     15         10       7.3                 66.7
+  Health      8          7       8.1                 87.5
+ Finance      3          3       7.0                100.0
+   Other     12         10       6.1                 83.3
+
+By priority:
+priority  total  completed  on_time  completion_rate_pct  on_time_pct_of_done
+     Low      9          3        1                 33.3                 33.3
+  Medium     35         32       25                 91.4                 78.1
+    High     19         17        9                 89.5                 52.9
+Critical      9          6        2                 66.7                 33.3
+
+Insights:
+  - Overall completion rate is 80.6% (58 of 72 tasks); 63.8% of completed tasks were finished on or before the due date.
+  - Strongest category: Finance (100.0% complete). Weakest: Personal (66.7%).
+  - Most tasks are completed on Monday (14 tasks); weekend completions total 5.
+  - Lowest completion by priority: Low (33.3%).
+  - Tasks take 117.0% of their estimated time on average - estimates are optimistic; add a buffer.
+  - 10 open task(s) are overdue - review them first.
+
+Charts saved:
+   outputs/charts/01_weekly_completion_trend.png
+   outputs/charts/02_completion_by_category.png
+   outputs/charts/03_status_by_priority.png
+   outputs/charts/04_weekday_pattern.png
+   outputs/charts/05_estimate_vs_actual.png
+[exit code 0]

@@ -1,0 +1,73 @@
+id,title,description,category,priority,status,created_date,due_date,completed_date,est_minutes,actual_minutes
+1,Book electricity appointment,Sample task #1 (personal),Personal,Medium,Completed,2026-10-01,2026-10-13,2026-10-12,15,10
+2,Revise home notes,Sample task #2 (study),Study,Low,Pending,2026-12-06,2026-12-18,,90,
+3,Prepare client report,Sample task #3 (work),Work,High,Completed,2026-10-27,2026-11-01,2026-11-02,30,30
+4,Prepare algorithms report,Sample task #4 (work),Work,Medium,Completed,2026-11-01,2026-11-03,2026-11-04,90,134
+5,Review SQL pull request,Sample task #5 (work),Work,Low,Pending,2026-10-13,2026-10-26,,45,
+6,File electricity documents,Sample task #6 (finance),Finance,Medium,Completed,2026-10-30,2026-11-02,2026-10-30,45,57
+7,Organise client,Sample task #7 (personal),Personal,Medium,Completed,2026-10-18,2026-10-29,2026-10-22,120,87
+8,Update SQL dashboard,Sample task #8 (work),Work,Medium,Completed,2026-11-25,2026-12-07,2026-12-05,45,37
+9,Book insurance check-up,Sample task #9 (health),Health,Critical,In Progress,2026-11-04,2026-11-10,,30,
+10,Prepare weekly report,Sample task #10 (work),Work,Low,Completed,2026-10-04,2026-10-17,2026-10-21,120,161
+11,Book project check-up,Sample task #11 (health),Health,Low,Completed,2026-11-08,2026-11-11,2026-11-11,60,93
+12,Sort project items,Sample task #12 (other),Other,Medium,Completed,2026-09-28,2026-10-04,2026-10-06,180,165
+13,Book SQL appointment,Sample task #13 (personal),Personal,High,Completed,2026-09-22,2026-10-05,2026-10-06,90,84
+14,File gym documents,Sample task #14 (finance),Finance,Critical,Completed,2026-10-09,2026-10-21,2026-10-22,45,46
+15,Write weekly summary,Sample task #15 (other),Other,Medium,Completed,2026-09-22,2026-09-28,2026-09-27,15,19
+16,Revise project notes,Sample task #16 (study),Study,Low,Completed,2026-10-14,2026-10-19,2026-10-20,120,162
+17,Write tax summary,Sample task #17 (other),Other,High,Completed,2026-11-05,2026-11-09,2026-11-05,15,20
+18,statistics workout,Sample task #18 (health),Health,Medium,Completed,2026-10-27,2026-11-09,2026-11-09,180,212
+19,Practice electricity problems,Sample task #19 (study),Study,Medium,Completed,2026-09-23,2026-10-01,2026-09-29,180,282
+20,Research client,Sample task #20 (other),Other,Medium,Completed,2026-11-14,2026-11-18,2026-11-18,180,253
+21,Plan home meeting,Sample task #21 (work),Work,High,Completed,2026-11-15,2026-11-18,2026-11-21,30,26
+22,Organise yoga,Sample task #22 (personal),Personal,Low,Pending,2026-11-25,2026-11-29,,90,
+23,Update electricity dashboard,Sample task #23 (work),Work,Medium,Completed,2026-10-24,2026-10-28,2026-11-02,45,43
+24,Prepare Python report,Sample task #24 (work),Work,Medium,Completed,2026-11-25,2026-11-27,2026-11-25,15,11
+25,Read chapter on client,Sample task #25 (study),Study,Medium,Pending,2026-11-22,2026-12-04,,45,
+26,home workout,Sample task #26 (health),Health,Medium,Completed,2026-09-27,2026-09-30,2026-09-29,45,53
+27,Review project pull request,Sample task #27 (work),Work,Medium,In Progress,2026-12-04,2026-12-18,,45,
+28,Sort SQL items,Sample task #28 (other),Other,High,Completed,2026-10-19,2026-10-20,2026-10-26,15,20
+29,Book SQL appointment,Sample task #29 (personal),Personal,Critical,Completed,2026-10-03,2026-10-12,2026-10-09,15,14
+30,Sort laptop items,Sample task #30 (other),Other,Medium,Completed,2026-10-15,2026-10-26,2026-10-26,15,16
+31,Read chapter on insurance,Sample task #31 (study),Study,High,Completed,2026-10-15,2026-10-20,2026-10-23,30,43
+32,Update tax dashboard,Sample task #32 (work),Work,Medium,Completed,2026-10-08,2026-10-15,2026-10-09,45,67
+33,Update statistics dashboard,Sample task #33 (work),Work,Low,Pending,2026-11-08,2026-11-14,,120,
+34,Sort yoga items,Sample task #34 (other),Other,Critical,Completed,2026-10-08,2026-10-13,2026-10-19,15,20
+35,Meal prep for laptop,Sample task #35 (health),Health,Medium,Completed,2026-10-26,2026-11-05,2026-11-04,45,67
+36,Plan project trip,Sample task #36 (personal),Personal,Medium,Completed,2026-10-21,2026-10-30,2026-10-27,30,25
+37,Plan home trip,Sample task #37 (personal),Personal,High,Completed,2026-10-22,2026-10-27,2026-10-23,30,33
+38,Research SQL,Sample task #38 (other),Other,Medium,Completed,2026-12-04,2026-12-14,2026-12-07,45,64
+39,Revise tax notes,Sample task #39 (study),Study,Critical,Completed,2026-12-01,2026-12-15,2026-12-07,180,247
+40,Pay insurance bill,Sample task #40 (finance),Finance,Medium,Completed,2026-11-19,2026-11-27,2026-11-27,15,17
+41,Call about algorithms,Sample task #41 (personal),Personal,High,Pending,2026-11-17,2026-11-24,,180,
+42,Finish algorithms assignment,Sample task #42 (study),Study,Medium,Completed,2026-10-15,2026-10-29,2026-10-28,120,136
+43,Finish SQL assignment,Sample task #43 (study),Study,High,Completed,2026-10-14,2026-10-19,2026-10-16,45,59
+44,insurance workout,Sample task #44 (health),Health,Medium,Completed,2026-11-22,2026-11-30,2026-12-02,60,89
+45,Plan Python trip,Sample task #45 (personal),Personal,Critical,Completed,2026-10-22,2026-11-04,2026-11-05,60,71
+46,Organise data,Sample task #46 (personal),Personal,Medium,Completed,2026-11-08,2026-11-16,2026-11-16,15,16
+47,Plan electricity meeting,Sample task #47 (work),Work,High,Completed,2026-11-06,2026-11-11,2026-11-12,180,213
+48,Fix tax issue,Sample task #48 (other),Other,High,Completed,2026-12-06,2026-12-07,2026-12-07,180,202
+49,Practice algorithms problems,Sample task #49 (study),Study,High,Completed,2026-10-31,2026-11-03,2026-11-03,90,117
+50,Write gym summary,Sample task #50 (other),Other,Low,Pending,2026-12-03,2026-12-07,,15,
+51,statistics workout,Sample task #51 (health),Health,Medium,Completed,2026-11-07,2026-11-18,2026-11-17,45,32
+52,Plan weekly meeting,Sample task #52 (work),Work,Medium,Completed,2026-10-30,2026-11-10,2026-11-09,180,231
+53,Plan algorithms trip,Sample task #53 (personal),Personal,Medium,Pending,2026-11-28,2026-12-03,,45,
+54,Finish tax assignment,Sample task #54 (study),Study,High,Completed,2026-11-25,2026-12-05,2026-12-05,120,175
+55,Practice laptop problems,Sample task #55 (study),Study,High,Completed,2026-10-27,2026-11-01,2026-10-31,90,121
+56,Review data pull request,Sample task #56 (work),Work,High,Completed,2026-11-15,2026-11-23,2026-11-25,180,185
+57,Call about insurance,Sample task #57 (personal),Personal,Critical,In Progress,2026-11-23,2026-11-29,,45,
+58,Revise gym notes,Sample task #58 (study),Study,Medium,Completed,2026-11-21,2026-12-04,2026-12-03,120,189
+59,Call about weekly,Sample task #59 (personal),Personal,High,Completed,2026-10-21,2026-10-25,2026-10-27,45,53
+60,Prepare home report,Sample task #60 (work),Work,Medium,Completed,2026-09-30,2026-10-11,2026-10-05,180,265
+61,Revise yoga notes,Sample task #61 (study),Study,Medium,Completed,2026-11-26,2026-12-07,2026-12-07,120,144
+62,Review weekly pull request,Sample task #62 (work),Work,Medium,Completed,2026-11-06,2026-11-16,2026-11-18,90,132
+63,Fix statistics issue,Sample task #63 (other),Other,High,Completed,2026-09-26,2026-10-09,2026-10-07,30,35
+64,Finish algorithms assignment,Sample task #64 (study),Study,High,Completed,2026-11-13,2026-11-18,2026-11-18,15,19
+65,Review electricity pull request,Sample task #65 (work),Work,High,In Progress,2026-12-03,2026-12-13,,120,
+66,Practice monthly problems,Sample task #66 (study),Study,Critical,Completed,2026-10-02,2026-10-04,2026-10-08,15,12
+67,Morning electricity routine,Sample task #67 (health),Health,Medium,Completed,2026-11-16,2026-11-24,2026-11-26,15,10
+68,Revise electricity notes,Sample task #68 (study),Study,Medium,Completed,2026-10-06,2026-10-14,2026-10-14,90,102
+69,Read chapter on insurance,Sample task #69 (study),Study,Medium,Completed,2026-09-27,2026-10-11,2026-10-13,30,28
+70,Sort algorithms items,Sample task #70 (other),Other,Low,Pending,2026-10-16,2026-10-22,,15,
+71,Book home appointment,Sample task #71 (personal),Personal,Medium,Completed,2026-09-20,2026-09-24,2026-09-23,90,79
+72,Call about algorithms,Sample task #72 (personal),Personal,Critical,Pending,2026-11-15,2026-11-17,,15,
